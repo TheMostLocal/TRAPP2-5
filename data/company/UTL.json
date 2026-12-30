@@ -1,0 +1,32 @@
+{
+  "ticker": "UTL",
+  "qid": "Q17144598",
+  "fetchedAt": "2026-12-30T23:00:21.777543Z",
+  "source": "wikidata",
+  "matchedBy": "cik",
+  "officers": "current",
+  "cik": "0000755001",
+  "name": "Unitil Corporation",
+  "description": "American interstate electricity and natural gas utility company",
+  "website": "http://www.unitil.com",
+  "isin": null,
+  "inception": "1984-01-01",
+  "employees": null,
+  "industry": "public utility",
+  "headquarters": "Hampton",
+  "executives": [],
+  "board": [],
+  "founders": [],
+  "products": [],
+  "countries": [
+    {
+      "name": "Massachusetts"
+    },
+    {
+      "name": "New Hampshire"
+    },
+    {
+      "name": "Maine"
+    }
+  ]
+}

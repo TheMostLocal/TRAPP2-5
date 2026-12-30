@@ -1,0 +1,29 @@
+{
+  "ticker": "SSD",
+  "qid": "Q29469208",
+  "fetchedAt": "2026-12-30T22:57:50.172740Z",
+  "source": "wikidata",
+  "matchedBy": "listing",
+  "officers": "current",
+  "cik": "0000920371",
+  "name": "Simpson Manufacturing Company",
+  "description": "US-based construction materials company",
+  "website": "https://simpsonmfg.com",
+  "isin": "US8290731053",
+  "inception": "1956-01-01",
+  "employees": 2500,
+  "industry": "construction",
+  "headquarters": "Pleasanton",
+  "executives": [],
+  "board": [],
+  "founders": [],
+  "products": [
+    {
+      "name": "tension element"
+    },
+    {
+      "name": "anchor bolt"
+    }
+  ],
+  "countries": []
+}

@@ -1,0 +1,29 @@
+{
+  "ticker": "UNF",
+  "qid": "Q7884645",
+  "fetchedAt": "2026-12-30T23:00:14.107221Z",
+  "source": "wikidata",
+  "matchedBy": "listing",
+  "officers": "current",
+  "cik": "0000717954",
+  "name": "UniFirst",
+  "description": "American multinational corporation",
+  "website": "http://www.unifirst.com/",
+  "isin": "US9047081040",
+  "inception": "1936-01-01",
+  "employees": null,
+  "industry": "industrial laundry",
+  "headquarters": "Wilmington",
+  "executives": [],
+  "board": [],
+  "founders": [],
+  "products": [
+    {
+      "name": "mat"
+    },
+    {
+      "name": "uniform"
+    }
+  ],
+  "countries": []
+}

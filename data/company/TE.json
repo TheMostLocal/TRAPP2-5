@@ -1,0 +1,13 @@
+{
+  "ticker": "TE",
+  "fetchedAt": "2026-12-30T22:58:35.361573Z",
+  "source": "wikidata",
+  "_noEntity": true,
+  "name": null,
+  "_rejected": {
+    "qid": "Q7669940",
+    "name": "TECO Energy",
+    "how": "listing",
+    "why": "another name ('TECO Energy' for 'T1 Energy Inc.')"
+  }
+}

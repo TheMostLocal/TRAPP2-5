@@ -1,0 +1,13 @@
+{
+  "ticker": "TTI",
+  "fetchedAt": "2026-12-30T22:59:46.569590Z",
+  "source": "wikidata",
+  "_noEntity": true,
+  "name": null,
+  "_rejected": {
+    "qid": "Q139354830",
+    "name": "Thai Textile Industry",
+    "how": "listing",
+    "why": "another name ('Thai Textile Industry' for 'TETRA Technologies, Inc.')"
+  }
+}

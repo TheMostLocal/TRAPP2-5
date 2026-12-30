@@ -1,0 +1,26 @@
+{
+  "ticker": "WNC",
+  "qid": "Q7958645",
+  "fetchedAt": "2026-12-30T23:01:33.886466Z",
+  "source": "wikidata",
+  "matchedBy": "listing",
+  "officers": "current",
+  "cik": "0000879526",
+  "name": "Wabash National",
+  "description": "American manufacturing company",
+  "website": "http://www.wabashnational.com/",
+  "isin": "US9295661071",
+  "inception": "1985-01-01",
+  "employees": null,
+  "industry": "transport",
+  "headquarters": "Lafayette",
+  "executives": [],
+  "board": [],
+  "founders": [],
+  "products": [
+    {
+      "name": "semi-trailer"
+    }
+  ],
+  "countries": []
+}

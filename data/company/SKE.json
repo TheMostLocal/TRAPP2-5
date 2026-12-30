@@ -1,0 +1,13 @@
+{
+  "ticker": "SKE",
+  "fetchedAt": "2026-12-30T22:57:08.944691Z",
+  "source": "wikidata",
+  "_noEntity": true,
+  "name": null,
+  "_rejected": {
+    "qid": "Q139354947",
+    "name": "Sakol Energy",
+    "how": "listing",
+    "why": "another name ('Sakol Energy' for 'Skeena Resources Limited')"
+  }
+}

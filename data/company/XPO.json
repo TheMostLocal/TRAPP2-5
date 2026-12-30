@@ -1,0 +1,35 @@
+{
+  "ticker": "XPO",
+  "qid": "Q8042415",
+  "fetchedAt": "2026-12-30T23:01:57.217723Z",
+  "source": "wikidata",
+  "matchedBy": "cik",
+  "officers": "current",
+  "cik": "0001166003",
+  "name": "XPO, Inc.",
+  "description": "American transportation company",
+  "website": "https://www.xpo.com/",
+  "isin": "US9837931008",
+  "inception": "1987-01-01",
+  "employees": null,
+  "industry": "transport industry",
+  "headquarters": "Greenwich",
+  "executives": [
+    {
+      "name": "Mario Harik",
+      "role": "Chief Executive Officer"
+    },
+    {
+      "name": "Brad Jacobs",
+      "role": "Chairperson"
+    }
+  ],
+  "board": [],
+  "founders": [
+    {
+      "name": "Brad Jacobs"
+    }
+  ],
+  "products": [],
+  "countries": []
+}

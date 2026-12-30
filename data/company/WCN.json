@@ -1,0 +1,29 @@
+{
+  "ticker": "WCN",
+  "qid": "Q7972797",
+  "fetchedAt": "2026-12-30T23:01:10.051832Z",
+  "source": "wikidata",
+  "matchedBy": "cik",
+  "officers": "current",
+  "cik": "0001318220",
+  "name": "Waste Connections",
+  "description": "North American integrated waste services company",
+  "website": "http://www.wasteconnections.com/",
+  "isin": "CA94106B1013",
+  "inception": "1997-01-01",
+  "employees": 19998,
+  "industry": "waste management",
+  "headquarters": "The Woodlands",
+  "executives": [],
+  "board": [],
+  "founders": [],
+  "products": [],
+  "countries": [
+    {
+      "name": "United States"
+    },
+    {
+      "name": "Canada"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "ticker": "TEX",
+  "qid": "Q1937503",
+  "fetchedAt": "2026-12-30T22:58:41.998847Z",
+  "source": "wikidata",
+  "matchedBy": "cik",
+  "officers": "current",
+  "cik": "0000097216",
+  "name": "Terex",
+  "description": "American manufacturer",
+  "website": "http://www.terex.com/",
+  "isin": "US8807791038",
+  "inception": "1925-01-01",
+  "employees": null,
+  "industry": "manufacture of machinery and equipment",
+  "headquarters": "Westport",
+  "executives": [],
+  "board": [],
+  "founders": [],
+  "products": [
+    {
+      "name": "crane"
+    }
+  ],
+  "countries": []
+}

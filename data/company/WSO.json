@@ -1,0 +1,26 @@
+{
+  "ticker": "WSO",
+  "qid": "Q7974766",
+  "fetchedAt": "2026-12-30T23:01:40.971056Z",
+  "source": "wikidata",
+  "matchedBy": "cik",
+  "officers": "current",
+  "cik": "0000105016",
+  "name": "Watsco",
+  "description": "American industrial company",
+  "website": "https://www.watsco.com/",
+  "isin": "US9426222009",
+  "inception": null,
+  "employees": null,
+  "industry": "heating, ventilation, and air conditioning",
+  "headquarters": "Miami",
+  "executives": [],
+  "board": [],
+  "founders": [],
+  "products": [
+    {
+      "name": "heating, ventilation, and air conditioning"
+    }
+  ],
+  "countries": []
+}

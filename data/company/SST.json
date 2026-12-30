@@ -1,0 +1,13 @@
+{
+  "ticker": "SST",
+  "fetchedAt": "2026-12-30T22:57:55.256929Z",
+  "source": "wikidata",
+  "_noEntity": true,
+  "name": null,
+  "_rejected": {
+    "qid": "Q139354347",
+    "name": "Sub Sri Thai",
+    "how": "listing",
+    "why": "another name ('Sub Sri Thai' for 'System1, Inc.')"
+  }
+}

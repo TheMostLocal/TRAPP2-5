@@ -1,0 +1,22 @@
+{
+  "ticker": "VLRS",
+  "qid": "Q431757",
+  "fetchedAt": "2026-12-30T23:00:37.672147Z",
+  "source": "wikidata",
+  "matchedBy": "cik",
+  "officers": "current",
+  "cik": "0001520504",
+  "name": "Volaris",
+  "description": "Mexican low-cost airline",
+  "website": "http://www.volaris.com",
+  "isin": null,
+  "inception": "2005-01-01",
+  "employees": null,
+  "industry": null,
+  "headquarters": "Mexico City",
+  "executives": [],
+  "board": [],
+  "founders": [],
+  "products": [],
+  "countries": []
+}

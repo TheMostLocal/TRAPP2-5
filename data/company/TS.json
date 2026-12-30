@@ -1,0 +1,26 @@
+{
+  "ticker": "TS",
+  "qid": "Q642106",
+  "fetchedAt": "2026-12-30T22:59:34.113461Z",
+  "source": "wikidata",
+  "matchedBy": "listing",
+  "officers": "current",
+  "cik": "0001190723",
+  "name": "Tenaris",
+  "description": "company",
+  "website": "https://www.tenaris.com/en",
+  "isin": "LU0156801721",
+  "inception": "2002-01-01",
+  "employees": 26980,
+  "industry": "mining industry",
+  "headquarters": "Luxembourg",
+  "executives": [],
+  "board": [],
+  "founders": [],
+  "products": [
+    {
+      "name": "chromite"
+    }
+  ],
+  "countries": []
+}

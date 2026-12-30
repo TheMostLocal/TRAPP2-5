@@ -1,0 +1,30 @@
+{
+  "ticker": "SWK",
+  "qid": "Q706094",
+  "fetchedAt": "2026-12-30T22:58:12.152559Z",
+  "source": "wikidata",
+  "matchedBy": "cik",
+  "officers": "current",
+  "cik": "0000093556",
+  "name": "Stanley Black & Decker",
+  "description": "American manufacturer of industrial tools and household hardware and provider of security products and locks",
+  "website": "http://www.stanleyblackanddecker.com",
+  "isin": "US8545021011",
+  "inception": "1843-01-01",
+  "employees": null,
+  "industry": "power tool",
+  "headquarters": "New Britain",
+  "executives": [],
+  "board": [],
+  "founders": [
+    {
+      "name": "Frederick Trent Stanley"
+    }
+  ],
+  "products": [
+    {
+      "name": "physical tool"
+    }
+  ],
+  "countries": []
+}

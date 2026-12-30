@@ -1,0 +1,26 @@
+{
+  "ticker": "SXI",
+  "qid": "Q48743554",
+  "fetchedAt": "2026-12-30T22:58:19.462091Z",
+  "source": "wikidata",
+  "matchedBy": "listing",
+  "officers": "current",
+  "cik": "0000310354",
+  "name": "Standex International",
+  "description": "American multinational manufacturer",
+  "website": "http://www.standex.com/",
+  "isin": "US8542311076",
+  "inception": null,
+  "employees": null,
+  "industry": null,
+  "headquarters": null,
+  "executives": [],
+  "board": [],
+  "founders": [],
+  "products": [
+    {
+      "name": "home appliance"
+    }
+  ],
+  "countries": []
+}

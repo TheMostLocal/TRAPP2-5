@@ -1,0 +1,30 @@
+{
+  "ticker": "SU",
+  "qid": "Q1516410",
+  "fetchedAt": "2026-12-30T22:57:59.539043Z",
+  "source": "wikidata",
+  "matchedBy": "cik",
+  "officers": "current",
+  "cik": "0000311337",
+  "name": "Suncor Energy",
+  "description": "Canadian energy company",
+  "website": "http://www.suncor.com/",
+  "isin": "CA8672241079",
+  "inception": "1917-01-01",
+  "employees": 12076,
+  "industry": "petroleum industry",
+  "headquarters": "Calgary",
+  "executives": [],
+  "board": [],
+  "founders": [],
+  "products": [
+    {
+      "name": "petroleum"
+    }
+  ],
+  "countries": [
+    {
+      "name": "Canada"
+    }
+  ]
+}

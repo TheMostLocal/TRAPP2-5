@@ -1,0 +1,22 @@
+{
+  "ticker": "TRN",
+  "qid": "Q7842860",
+  "fetchedAt": "2026-12-30T22:59:27.401870Z",
+  "source": "wikidata",
+  "matchedBy": "cik",
+  "officers": "current",
+  "cik": "0000099780",
+  "name": "Trinity Industries",
+  "description": "American company",
+  "website": "http://www.trin.net/Default.asp",
+  "isin": "US8965221091",
+  "inception": "1933-01-01",
+  "employees": null,
+  "industry": "conglomerate",
+  "headquarters": "Dallas",
+  "executives": [],
+  "board": [],
+  "founders": [],
+  "products": [],
+  "countries": []
+}

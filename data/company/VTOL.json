@@ -1,0 +1,26 @@
+{
+  "ticker": "VTOL",
+  "qid": "Q4969137",
+  "fetchedAt": "2026-12-30T23:00:51.989346Z",
+  "source": "wikidata",
+  "matchedBy": "listing",
+  "officers": "current",
+  "cik": "0001525221",
+  "name": "Bristow Helicopters",
+  "description": "British civil helicopter company",
+  "website": "http://www.bristowgroup.com/",
+  "isin": null,
+  "inception": "1953-01-01",
+  "employees": null,
+  "industry": null,
+  "headquarters": "Aberdeen",
+  "executives": [],
+  "board": [],
+  "founders": [
+    {
+      "name": "Alan Bristow"
+    }
+  ],
+  "products": [],
+  "countries": []
+}

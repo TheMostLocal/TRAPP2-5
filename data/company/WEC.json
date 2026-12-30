@@ -1,0 +1,26 @@
+{
+  "ticker": "WEC",
+  "qid": "Q8027166",
+  "fetchedAt": "2026-12-30T23:01:14.218453Z",
+  "source": "wikidata",
+  "matchedBy": "cik",
+  "officers": "current",
+  "cik": "0000783325",
+  "name": "WEC Energy Group",
+  "description": "American energy company providing electricity and natural gas to 4.4 million customers",
+  "website": "http://www.wisconsinenergy.com",
+  "isin": "US92939U1060",
+  "inception": "1896-01-01",
+  "employees": null,
+  "industry": null,
+  "headquarters": "Milwaukee",
+  "executives": [],
+  "board": [],
+  "founders": [],
+  "products": [],
+  "countries": [
+    {
+      "name": "United States"
+    }
+  ]
+}

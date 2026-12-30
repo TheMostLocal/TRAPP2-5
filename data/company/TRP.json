@@ -1,0 +1,42 @@
+{
+  "ticker": "TRP",
+  "qid": "Q1516108",
+  "fetchedAt": "2026-12-30T22:59:31.831301Z",
+  "source": "wikidata",
+  "matchedBy": "listing",
+  "officers": "current",
+  "cik": "0001232384",
+  "name": "TC Energy",
+  "description": "company",
+  "website": "https://www.tcenergy.com",
+  "isin": "CA89353D1078",
+  "inception": "1951-01-01",
+  "employees": 3550,
+  "industry": "energy industry",
+  "headquarters": "Calgary",
+  "executives": [],
+  "board": [],
+  "founders": [],
+  "products": [
+    {
+      "name": "pipeline transport"
+    },
+    {
+      "name": "electricity generation"
+    },
+    {
+      "name": "natural gas storage"
+    }
+  ],
+  "countries": [
+    {
+      "name": "Mexico"
+    },
+    {
+      "name": "United States"
+    },
+    {
+      "name": "Canada"
+    }
+  ]
+}

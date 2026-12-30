@@ -1,0 +1,22 @@
+{
+  "ticker": "TALO",
+  "qid": "Q39055285",
+  "fetchedAt": "2026-12-30T22:58:26.139884Z",
+  "source": "wikidata",
+  "matchedBy": "listing",
+  "officers": "current",
+  "cik": "0001724965",
+  "name": "Talos Energy",
+  "description": "American energy company",
+  "website": "https://www.talosenergy.com/",
+  "isin": "US87484T1088",
+  "inception": "2012-01-01",
+  "employees": null,
+  "industry": "petroleum industry",
+  "headquarters": null,
+  "executives": [],
+  "board": [],
+  "founders": [],
+  "products": [],
+  "countries": []
+}

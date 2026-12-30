@@ -1,0 +1,13 @@
+{
+  "ticker": "TBN",
+  "fetchedAt": "2026-12-30T22:58:31.007534Z",
+  "source": "wikidata",
+  "_noEntity": true,
+  "name": null,
+  "_rejected": {
+    "qid": "Q139353890",
+    "name": "TBN Corporation",
+    "how": "listing",
+    "why": "another name ('TBN Corporation' for 'Tamboran Resources Corporation')"
+  }
+}

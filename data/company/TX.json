@@ -1,0 +1,26 @@
+{
+  "ticker": "TX",
+  "qid": "Q918208",
+  "fetchedAt": "2026-12-30T22:59:51.465067Z",
+  "source": "wikidata",
+  "matchedBy": "listing",
+  "officers": "current",
+  "cik": "0001342874",
+  "name": "Ternium S.A.",
+  "description": "Steel company with presence in major Latin American markets, including Argentina, Brasil, Mexico and Colombia.",
+  "website": "https://ternium.com/",
+  "isin": "US8808901081",
+  "inception": "2005-01-01",
+  "employees": 16600,
+  "industry": "iron and steel industry",
+  "headquarters": "Luxembourg",
+  "executives": [],
+  "board": [],
+  "founders": [],
+  "products": [
+    {
+      "name": "steel"
+    }
+  ],
+  "countries": []
+}

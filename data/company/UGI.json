@@ -1,0 +1,31 @@
+{
+  "ticker": "UGI",
+  "qid": "Q2852632",
+  "fetchedAt": "2026-12-30T23:00:02.024253Z",
+  "source": "wikidata",
+  "matchedBy": "listing",
+  "officers": "current",
+  "cik": "0000884614",
+  "name": "UGI Corporation",
+  "description": "multinational LPG distribution company headquartered in King of Prussia, Pennsylvania, United States",
+  "website": "https://www.ugicorp.com/",
+  "isin": "US9026811052",
+  "inception": "1882-01-01",
+  "employees": null,
+  "industry": "energy industry",
+  "headquarters": "King of Prussia",
+  "executives": [
+    {
+      "name": "John L. Walsh Jr.",
+      "role": "Chief Executive Officer"
+    }
+  ],
+  "board": [],
+  "founders": [],
+  "products": [],
+  "countries": [
+    {
+      "name": "Pennsylvania"
+    }
+  ]
+}

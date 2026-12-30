@@ -1,0 +1,22 @@
+{
+  "ticker": "WBX",
+  "qid": "Q107183498",
+  "fetchedAt": "2026-12-30T23:01:05.955536Z",
+  "source": "wikidata",
+  "matchedBy": "listing",
+  "officers": "current",
+  "cik": "0001866501",
+  "name": "Wallbox",
+  "description": "Spanish company for EV charging appliances",
+  "website": "https://wallbox.com/",
+  "isin": "NL0015002J03",
+  "inception": "2015-01-01",
+  "employees": 1400,
+  "industry": null,
+  "headquarters": "Barcelona",
+  "executives": [],
+  "board": [],
+  "founders": [],
+  "products": [],
+  "countries": []
+}

@@ -1,0 +1,26 @@
+{
+  "ticker": "TT",
+  "qid": "Q1663044",
+  "fetchedAt": "2026-12-30T22:59:36.264323Z",
+  "source": "wikidata",
+  "matchedBy": "cik",
+  "officers": "current",
+  "cik": "0001466258",
+  "name": "Ingersoll Rand",
+  "description": "industrial manufacturing company (1871-2020)",
+  "website": "http://www.ingersollrand.com",
+  "isin": "IE00B6330302",
+  "inception": "1871-01-01",
+  "employees": null,
+  "industry": "conglomerate",
+  "headquarters": "Swords",
+  "executives": [],
+  "board": [],
+  "founders": [
+    {
+      "name": "Simon Ingersoll"
+    }
+  ],
+  "products": [],
+  "countries": []
+}

@@ -1,0 +1,22 @@
+{
+  "ticker": "TDW",
+  "qid": "Q7800873",
+  "fetchedAt": "2026-12-30T22:58:33.155989Z",
+  "source": "wikidata",
+  "matchedBy": "cik",
+  "officers": "current",
+  "cik": "0000098222",
+  "name": "Tidewater",
+  "description": "American corporation providing marine services to the offshore petroleum industry",
+  "website": "https://www.tdw.com/",
+  "isin": "US88642R1095",
+  "inception": "1956-01-01",
+  "employees": 4513,
+  "industry": "water transport",
+  "headquarters": "Houston",
+  "executives": [],
+  "board": [],
+  "founders": [],
+  "products": [],
+  "countries": []
+}

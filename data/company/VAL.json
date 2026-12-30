@@ -1,0 +1,22 @@
+{
+  "ticker": "VAL",
+  "qid": "Q5379929",
+  "fetchedAt": "2026-12-30T23:00:23.882183Z",
+  "source": "wikidata",
+  "matchedBy": "cik",
+  "officers": "current",
+  "cik": "0000314808",
+  "name": "Valaris plc",
+  "description": "UK-based energy company",
+  "website": "https://www.valaris.com/home/default.aspx",
+  "isin": "GB00B4VLR192",
+  "inception": "1987-01-01",
+  "employees": null,
+  "industry": "petroleum industry",
+  "headquarters": "London",
+  "executives": [],
+  "board": [],
+  "founders": [],
+  "products": [],
+  "countries": []
+}

@@ -1,0 +1,34 @@
+{
+  "ticker": "YPF",
+  "qid": "Q2006989",
+  "fetchedAt": "2026-12-30T23:02:02.261306Z",
+  "source": "wikidata",
+  "matchedBy": "cik",
+  "officers": "current",
+  "cik": "0000904851",
+  "name": "YPF",
+  "description": "Argentine energy company",
+  "website": "https://www.ypf.com/english/Paginas/Home.aspx",
+  "isin": "US9842451000",
+  "inception": "1922-06-03",
+  "employees": null,
+  "industry": "petroleum industry",
+  "headquarters": "Buenos Aires",
+  "executives": [],
+  "board": [],
+  "founders": [
+    {
+      "name": "Hip\u00f3lito Yrigoyen"
+    }
+  ],
+  "products": [
+    {
+      "name": "fuel"
+    }
+  ],
+  "countries": [
+    {
+      "name": "Argentina"
+    }
+  ]
+}

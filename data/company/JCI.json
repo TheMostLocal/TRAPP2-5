@@ -1,0 +1,30 @@
+{
+  "ticker": "JCI",
+  "qid": "Q667865",
+  "fetchedAt": "2026-12-30T22:49:21.673500Z",
+  "source": "wikidata",
+  "matchedBy": "cik",
+  "officers": "current",
+  "cik": "0000833444",
+  "name": "Johnson Controls",
+  "description": "Irish tax-registered corporation",
+  "website": "https://www.johnsoncontrols.com/",
+  "isin": "IE00BY7QL619",
+  "inception": "1885-01-01",
+  "employees": 120000,
+  "industry": null,
+  "headquarters": "Cork",
+  "executives": [],
+  "board": [],
+  "founders": [
+    {
+      "name": "Warren Seymour Johnson"
+    }
+  ],
+  "products": [
+    {
+      "name": "HVAC control system"
+    }
+  ],
+  "countries": []
+}

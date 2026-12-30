@@ -1,0 +1,13 @@
+{
+  "ticker": "INR",
+  "fetchedAt": "2026-12-30T22:48:58.994146Z",
+  "source": "wikidata",
+  "_noEntity": true,
+  "name": null,
+  "_rejected": {
+    "qid": "Q104857603",
+    "name": "Ioneer",
+    "how": "ticker",
+    "why": "a company of australia; the listing's is united states"
+  }
+}

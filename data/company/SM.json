@@ -1,0 +1,26 @@
+{
+  "ticker": "SM",
+  "qid": "Q16984687",
+  "fetchedAt": "2026-12-30T22:57:14.184476Z",
+  "source": "wikidata",
+  "matchedBy": "cik",
+  "officers": "current",
+  "cik": "0000893538",
+  "name": "SM Energy",
+  "description": "petroleum and natural gas exploration company",
+  "website": "http://www.sm-energy.com",
+  "isin": "US78454L1008",
+  "inception": "1908-01-01",
+  "employees": null,
+  "industry": "petroleum industry",
+  "headquarters": "Denver",
+  "executives": [],
+  "board": [],
+  "founders": [],
+  "products": [
+    {
+      "name": "petroleum"
+    }
+  ],
+  "countries": []
+}

@@ -1,0 +1,13 @@
+{
+  "ticker": "MTX",
+  "fetchedAt": "2026-12-30T22:52:11.152574Z",
+  "source": "wikidata",
+  "_noEntity": true,
+  "name": null,
+  "_rejected": {
+    "qid": "Q128929",
+    "name": "MTU Aero Engines",
+    "how": "listing",
+    "why": "another name ('MTU Aero Engines' for 'Minerals Technologies Inc.')"
+  }
+}

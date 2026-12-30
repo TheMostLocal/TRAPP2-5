@@ -1,0 +1,26 @@
+{
+  "ticker": "SID",
+  "qid": "Q400384",
+  "fetchedAt": "2026-12-30T22:57:00.663592Z",
+  "source": "wikidata",
+  "matchedBy": "cik",
+  "officers": "current",
+  "cik": "0001049659",
+  "name": "Companhia Sider\u00fargica Nacional",
+  "description": "Brazilian steel company",
+  "website": "http://www.csn.com.br/",
+  "isin": "BRCSNAACNOR6",
+  "inception": "1941-01-01",
+  "employees": null,
+  "industry": "iron and steel industry",
+  "headquarters": "Rio de Janeiro",
+  "executives": [],
+  "board": [],
+  "founders": [],
+  "products": [
+    {
+      "name": "steel"
+    }
+  ],
+  "countries": []
+}

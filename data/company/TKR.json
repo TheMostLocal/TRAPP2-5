@@ -1,0 +1,30 @@
+{
+  "ticker": "TKR",
+  "qid": "Q469553",
+  "fetchedAt": "2026-12-30T22:59:06.512219Z",
+  "source": "wikidata",
+  "matchedBy": "cik",
+  "officers": "current",
+  "cik": "0000098362",
+  "name": "Timken Company",
+  "description": "company",
+  "website": "http://www.timken.com/",
+  "isin": "US8873891043",
+  "inception": "1899-01-01",
+  "employees": null,
+  "industry": "industrial manufacturing",
+  "headquarters": "North Canton",
+  "executives": [],
+  "board": [],
+  "founders": [
+    {
+      "name": "Henry Timken"
+    }
+  ],
+  "products": [
+    {
+      "name": "lithium grease"
+    }
+  ],
+  "countries": []
+}
