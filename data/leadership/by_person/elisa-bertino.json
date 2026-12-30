@@ -5,13 +5,18 @@
   "birthPlace": "Rome",
   "image": null,
   "occupations": [
-    "computer scientist",
-    "university teacher"
+    "university teacher",
+    "computer scientist"
   ],
   "education": [
     "University of Pisa"
   ],
   "employers": [
+    {
+      "company": "University of Genoa",
+      "start": null,
+      "end": null
+    },
     {
       "company": "Purdue University",
       "start": null,
@@ -19,11 +24,6 @@
     },
     {
       "company": "University of Milan",
-      "start": null,
-      "end": null
-    },
-    {
-      "company": "University of Genoa",
       "start": null,
       "end": null
     }
