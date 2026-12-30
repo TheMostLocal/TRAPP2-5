@@ -1,0 +1,30 @@
+{
+  "ticker": "SUN",
+  "qid": "Q1423218",
+  "fetchedAt": "2026-12-30T22:58:01.763595Z",
+  "source": "wikidata",
+  "matchedBy": "listing",
+  "officers": "current",
+  "cik": "0001552275",
+  "name": "Sunoco",
+  "description": "American petroleum and petrochemical manufacturer",
+  "website": "https://www.sunoco.com/",
+  "isin": "US86764P1093",
+  "inception": "1886-01-01",
+  "employees": null,
+  "industry": "manufacture of refined petroleum products",
+  "headquarters": "Dallas",
+  "executives": [],
+  "board": [],
+  "founders": [
+    {
+      "name": "Joseph Newton Pew"
+    }
+  ],
+  "products": [],
+  "countries": [
+    {
+      "name": "United States"
+    }
+  ]
+}

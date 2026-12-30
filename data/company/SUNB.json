@@ -1,0 +1,27 @@
+{
+  "ticker": "SUNB",
+  "qid": "Q4805956",
+  "fetchedAt": "2026-12-30T22:58:04.119917Z",
+  "source": "wikidata",
+  "matchedBy": "listing",
+  "officers": "current",
+  "cik": "0002083785",
+  "name": "Sunbelt Rentals",
+  "description": "American industrial equipment rental company",
+  "website": "https://www.sunbeltrentals.com/",
+  "isin": "GB0000536739",
+  "inception": "1947-01-01",
+  "employees": null,
+  "industry": "equipment rental",
+  "headquarters": "Fort Mill",
+  "executives": [
+    {
+      "name": "Paul Walker",
+      "role": "Chairperson"
+    }
+  ],
+  "board": [],
+  "founders": [],
+  "products": [],
+  "countries": []
+}

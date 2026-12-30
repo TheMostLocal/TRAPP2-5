@@ -1,0 +1,26 @@
+{
+  "ticker": "TREX",
+  "qid": "Q16985774",
+  "fetchedAt": "2026-12-30T22:59:22.967837Z",
+  "source": "wikidata",
+  "matchedBy": "listing",
+  "officers": "current",
+  "cik": "0001069878",
+  "name": "Trex Company, Inc.",
+  "description": "American building materials company",
+  "website": "http://trex.com",
+  "isin": "US89531P1057",
+  "inception": "1996-01-01",
+  "employees": null,
+  "industry": null,
+  "headquarters": "Winchester",
+  "executives": [],
+  "board": [],
+  "founders": [],
+  "products": [
+    {
+      "name": "deck"
+    }
+  ],
+  "countries": []
+}

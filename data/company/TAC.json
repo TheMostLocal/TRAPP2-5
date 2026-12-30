@@ -1,0 +1,30 @@
+{
+  "ticker": "TAC",
+  "qid": "Q2448801",
+  "fetchedAt": "2026-12-30T22:58:23.797354Z",
+  "source": "wikidata",
+  "matchedBy": "cik",
+  "officers": "current",
+  "cik": "0001144800",
+  "name": "TransAlta Corporation",
+  "description": "Global electricity generation company",
+  "website": "http://www.transalta.com",
+  "isin": "CA89346D1078",
+  "inception": "1909-01-01",
+  "employees": null,
+  "industry": "electricity generation",
+  "headquarters": "Calgary",
+  "executives": [],
+  "board": [],
+  "founders": [],
+  "products": [
+    {
+      "name": "electricity generation"
+    }
+  ],
+  "countries": [
+    {
+      "name": "worldwide"
+    }
+  ]
+}

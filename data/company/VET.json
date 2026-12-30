@@ -1,0 +1,26 @@
+{
+  "ticker": "VET",
+  "qid": "Q7921589",
+  "fetchedAt": "2026-12-30T23:00:28.154044Z",
+  "source": "wikidata",
+  "matchedBy": "listing",
+  "officers": "current",
+  "cik": "0001293135",
+  "name": "Vermilion Energy",
+  "description": "Energy company",
+  "website": "https://www.vermilionenergy.fr/",
+  "isin": "CA9237251058",
+  "inception": "1994-01-01",
+  "employees": 166,
+  "industry": "petroleum industry",
+  "headquarters": "Calgary",
+  "executives": [],
+  "board": [],
+  "founders": [],
+  "products": [
+    {
+      "name": "oil"
+    }
+  ],
+  "countries": []
+}

@@ -1,0 +1,13 @@
+{
+  "ticker": "ONT",
+  "fetchedAt": "2026-12-30T22:54:12.671444Z",
+  "source": "wikidata",
+  "_noEntity": true,
+  "name": null,
+  "_rejected": {
+    "qid": "Q104839317",
+    "name": "1300 SMILES",
+    "how": "listing",
+    "why": "a company of australia; the listing's is united states"
+  }
+}

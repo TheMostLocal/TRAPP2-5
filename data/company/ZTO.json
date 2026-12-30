@@ -1,0 +1,26 @@
+{
+  "ticker": "ZTO",
+  "qid": "Q10876705",
+  "fetchedAt": "2026-12-30T23:02:07.651028Z",
+  "source": "wikidata",
+  "matchedBy": "cik",
+  "officers": "current",
+  "cik": "0001677250",
+  "name": "ZTO Express",
+  "description": "Chinese company",
+  "website": "http://www.zto.com/",
+  "isin": null,
+  "inception": "2002-05-08",
+  "employees": null,
+  "industry": "logistics",
+  "headquarters": "Huaxin Town",
+  "executives": [],
+  "board": [],
+  "founders": [],
+  "products": [],
+  "countries": [
+    {
+      "name": "People's Republic of China"
+    }
+  ]
+}

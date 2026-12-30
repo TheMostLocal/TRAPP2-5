@@ -1,0 +1,26 @@
+{
+  "ticker": "MIR",
+  "qid": "Q30298277",
+  "fetchedAt": "2026-12-30T22:51:26.554573Z",
+  "source": "wikidata",
+  "matchedBy": "listing",
+  "officers": "current",
+  "cik": "0001809987",
+  "name": "Mirion Technologies",
+  "description": "company in the United States",
+  "website": "https://www.mirion.com/",
+  "isin": "US60471A1016",
+  "inception": null,
+  "employees": null,
+  "industry": "electronics",
+  "headquarters": "Atlanta",
+  "executives": [],
+  "board": [],
+  "founders": [],
+  "products": [
+    {
+      "name": "ADM-300"
+    }
+  ],
+  "countries": []
+}

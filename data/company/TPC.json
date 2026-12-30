@@ -1,0 +1,26 @@
+{
+  "ticker": "TPC",
+  "qid": "Q7856971",
+  "fetchedAt": "2026-12-30T22:59:16.181365Z",
+  "source": "wikidata",
+  "matchedBy": "cik",
+  "officers": "current",
+  "cik": "0000077543",
+  "name": "Tutor Perini",
+  "description": "U.S. construction company",
+  "website": "http://www.tutorperini.com/",
+  "isin": "US9011091082",
+  "inception": "1894-01-01",
+  "employees": null,
+  "industry": "construction",
+  "headquarters": "Los Angeles",
+  "executives": [],
+  "board": [],
+  "founders": [
+    {
+      "name": "Albert Garrow Tutor"
+    }
+  ],
+  "products": [],
+  "countries": []
+}

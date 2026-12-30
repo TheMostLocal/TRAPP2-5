@@ -1,0 +1,26 @@
+{
+  "ticker": "WLK",
+  "qid": "Q17326957",
+  "fetchedAt": "2026-12-30T23:01:26.446348Z",
+  "source": "wikidata",
+  "matchedBy": "cik",
+  "officers": "current",
+  "cik": "0001262823",
+  "name": "Westlake Corporation",
+  "description": "American petrochemical company",
+  "website": "http://www.westlake.com",
+  "isin": "US9604131022",
+  "inception": "1986-01-01",
+  "employees": 2200,
+  "industry": "petroleum industry",
+  "headquarters": "Houston",
+  "executives": [],
+  "board": [],
+  "founders": [
+    {
+      "name": "Ting Tsung Chao"
+    }
+  ],
+  "products": [],
+  "countries": []
+}

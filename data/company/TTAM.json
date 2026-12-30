@@ -1,0 +1,13 @@
+{
+  "ticker": "TTAM",
+  "fetchedAt": "2026-12-30T22:59:39.138620Z",
+  "source": "wikidata",
+  "_noEntity": true,
+  "name": null,
+  "_rejected": {
+    "qid": "Q2903718",
+    "name": "Tiv Taam Holdings 1 Ltd",
+    "how": "listing",
+    "why": "a company of israel; the listing's is belgium"
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "ticker": "WDS",
+  "qid": "Q1812208",
+  "fetchedAt": "2026-12-30T23:01:12.166093Z",
+  "source": "wikidata",
+  "matchedBy": "cik",
+  "officers": "current",
+  "cik": "0000844551",
+  "name": "Woodside Energy",
+  "description": "Australian petroleum exploration and production company",
+  "website": "https://www.woodside.com/",
+  "isin": "AU000000WPL2",
+  "inception": "1954-07-26",
+  "employees": null,
+  "industry": "petroleum industry",
+  "headquarters": "Perth",
+  "executives": [
+    {
+      "name": "Elizabeth Westcott",
+      "role": "Chief Executive Officer"
+    },
+    {
+      "name": "Richard Goyder",
+      "role": "Chairperson"
+    }
+  ],
+  "board": [],
+  "founders": [],
+  "products": [
+    {
+      "name": "natural gas"
+    },
+    {
+      "name": "liquefied natural gas"
+    },
+    {
+      "name": "liquified petroleum gas"
+    },
+    {
+      "name": "natural-gas condensate"
+    },
+    {
+      "name": "petroleum"
+    }
+  ],
+  "countries": []
+}

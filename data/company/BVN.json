@@ -1,0 +1,26 @@
+{
+  "ticker": "BVN",
+  "qid": "Q1001788",
+  "fetchedAt": "2026-12-30T22:41:26.987906Z",
+  "source": "wikidata",
+  "matchedBy": "cik",
+  "officers": "current",
+  "cik": "0001013131",
+  "name": "Buenaventura",
+  "description": "Peruvian precious metals company",
+  "website": "http://www.buenaventura.com/",
+  "isin": "US2044481040",
+  "inception": "1953-01-01",
+  "employees": null,
+  "industry": "mining",
+  "headquarters": "Lima",
+  "executives": [],
+  "board": [],
+  "founders": [],
+  "products": [
+    {
+      "name": "precious metal"
+    }
+  ],
+  "countries": []
+}

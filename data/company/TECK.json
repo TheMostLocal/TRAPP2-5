@@ -1,0 +1,22 @@
+{
+  "ticker": "TECK",
+  "qid": "Q688725",
+  "fetchedAt": "2026-12-30T22:58:37.653696Z",
+  "source": "wikidata",
+  "matchedBy": "listing",
+  "officers": "current",
+  "cik": "0000886986",
+  "name": "Teck Resources",
+  "description": "Canadian mining company",
+  "website": "http://www.teck.com/",
+  "isin": "CA8787422044",
+  "inception": "2001-01-01",
+  "employees": null,
+  "industry": "zinc industry",
+  "headquarters": "Vancouver",
+  "executives": [],
+  "board": [],
+  "founders": [],
+  "products": [],
+  "countries": []
+}

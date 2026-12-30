@@ -1,0 +1,22 @@
+{
+  "ticker": "STN",
+  "qid": "Q2331913",
+  "fetchedAt": "2026-12-30T22:57:57.490296Z",
+  "source": "wikidata",
+  "matchedBy": "cik",
+  "officers": "current",
+  "cik": "0001131383",
+  "name": "Stantec",
+  "description": "international professional services company in the design and consulting industry.",
+  "website": "https://www.stantec.com/",
+  "isin": "CA85472N1096",
+  "inception": "1954-01-01",
+  "employees": 22000,
+  "industry": null,
+  "headquarters": "Edmonton",
+  "executives": [],
+  "board": [],
+  "founders": [],
+  "products": [],
+  "countries": []
+}

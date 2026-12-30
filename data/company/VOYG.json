@@ -1,0 +1,31 @@
+{
+  "ticker": "VOYG",
+  "qid": "Q133802652",
+  "fetchedAt": "2026-12-30T23:00:47.114623Z",
+  "source": "wikidata",
+  "matchedBy": "cik",
+  "officers": "current",
+  "cik": "0001788060",
+  "name": "Voyager Technologies",
+  "description": "American space technology company",
+  "website": "https://voyagertechnologies.com/",
+  "isin": "US92892B1035",
+  "inception": "2019-08-15",
+  "employees": null,
+  "industry": "space industry",
+  "headquarters": "Denver",
+  "executives": [
+    {
+      "name": "Dylan Taylor",
+      "role": "Chief Executive Officer"
+    },
+    {
+      "name": "Matthew Kuta",
+      "role": "Chairperson"
+    }
+  ],
+  "board": [],
+  "founders": [],
+  "products": [],
+  "countries": []
+}

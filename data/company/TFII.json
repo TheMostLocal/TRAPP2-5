@@ -1,0 +1,22 @@
+{
+  "ticker": "TFII",
+  "qid": "Q7833614",
+  "fetchedAt": "2026-12-30T22:58:44.224845Z",
+  "source": "wikidata",
+  "matchedBy": "listing",
+  "officers": "current",
+  "cik": "0001588823",
+  "name": "TFI International",
+  "description": "Canadian multi-national transport and logistics company",
+  "website": "https://tfiintl.com",
+  "isin": null,
+  "inception": "1957-01-01",
+  "employees": 16753,
+  "industry": "logistics",
+  "headquarters": "Saint-Laurent",
+  "executives": [],
+  "board": [],
+  "founders": [],
+  "products": [],
+  "countries": []
+}

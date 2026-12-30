@@ -1,0 +1,22 @@
+{
+  "ticker": "SPXC",
+  "qid": "Q2207629",
+  "fetchedAt": "2026-12-30T22:57:42.588491Z",
+  "source": "wikidata",
+  "matchedBy": "cik",
+  "officers": "current",
+  "cik": "0000088205",
+  "name": "SPX Technologies",
+  "description": "American manufacturing company",
+  "website": "http://www.spx.com",
+  "isin": "US7846351044",
+  "inception": "1912-01-01",
+  "employees": null,
+  "industry": "conglomerate",
+  "headquarters": "Charlotte",
+  "executives": [],
+  "board": [],
+  "founders": [],
+  "products": [],
+  "countries": []
+}

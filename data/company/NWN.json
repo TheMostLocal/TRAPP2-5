@@ -1,0 +1,13 @@
+{
+  "ticker": "NWN",
+  "fetchedAt": "2026-12-30T22:53:39.265598Z",
+  "source": "wikidata",
+  "_noEntity": true,
+  "name": null,
+  "_rejected": {
+    "qid": "Q6955989",
+    "name": "NW Natural",
+    "how": "listing",
+    "why": "another name ('NW Natural' for 'Northwest Natural Holding Company')"
+  }
+}

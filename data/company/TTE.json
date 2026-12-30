@@ -1,0 +1,94 @@
+{
+  "ticker": "TTE",
+  "qid": "Q154037",
+  "fetchedAt": "2026-12-30T22:59:43.638794Z",
+  "source": "wikidata",
+  "matchedBy": "listing",
+  "officers": "current",
+  "cik": "0000879764",
+  "name": "TotalEnergies",
+  "description": "French multinational energy and petroleum company",
+  "website": "https://www.totalenergies.com/",
+  "isin": "FR0000120271",
+  "inception": "1924-03-28",
+  "employees": 101513,
+  "industry": "activities of head offices",
+  "headquarters": "Courbevoie",
+  "executives": [
+    {
+      "name": "Patrick Pouyann\u00e9",
+      "role": "Chief Executive Officer"
+    }
+  ],
+  "board": [
+    {
+      "name": "Patrick Pouyann\u00e9",
+      "role": "Board Member"
+    },
+    {
+      "name": "Barbara Kux",
+      "role": "Board Member"
+    },
+    {
+      "name": "Glenn Hubbard",
+      "role": "Board Member"
+    },
+    {
+      "name": "Patricia Barbizet",
+      "role": "Board Member"
+    },
+    {
+      "name": "Jacques Aschenbroich",
+      "role": "Board Member"
+    },
+    {
+      "name": "Anne-Marie Idrac",
+      "role": "Board Member"
+    },
+    {
+      "name": "Jean Lemierre",
+      "role": "Board Member"
+    },
+    {
+      "name": "Maria van der Hoeven",
+      "role": "Board Member"
+    },
+    {
+      "name": "Helen Lee Bouygues",
+      "role": "Board Member"
+    },
+    {
+      "name": "J\u00e9r\u00f4me Contamine",
+      "role": "Board Member"
+    },
+    {
+      "name": "Marie-Christine Coisne-Roquette",
+      "role": "Board Member"
+    },
+    {
+      "name": "Angel Pobo",
+      "role": "Board Member"
+    },
+    {
+      "name": "Mark Cutifani",
+      "role": "Board Member"
+    }
+  ],
+  "founders": [
+    {
+      "name": "Ernest Mercier"
+    }
+  ],
+  "products": [
+    {
+      "name": "motor oil"
+    },
+    {
+      "name": "lithium grease"
+    },
+    {
+      "name": "motor fuel"
+    }
+  ],
+  "countries": []
+}

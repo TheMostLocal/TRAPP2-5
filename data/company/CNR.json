@@ -1,0 +1,13 @@
+{
+  "ticker": "CNR",
+  "fetchedAt": "2026-12-30T22:42:49.755113Z",
+  "source": "wikidata",
+  "_noEntity": true,
+  "name": null,
+  "_rejected": {
+    "qid": "Q624798",
+    "name": "Canadian National Railway",
+    "how": "listing",
+    "why": "a company of canada; the listing's is united states"
+  }
+}

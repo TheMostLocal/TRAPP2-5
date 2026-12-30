@@ -1,0 +1,26 @@
+{
+  "ticker": "WOR",
+  "qid": "Q2594130",
+  "fetchedAt": "2026-12-30T23:01:35.950846Z",
+  "source": "wikidata",
+  "matchedBy": "cik",
+  "officers": "current",
+  "cik": "0000108516",
+  "name": "Worthington Industries",
+  "description": "metals manufacturing company founded in 1955",
+  "website": "https://worthingtonindustries.com/Home",
+  "isin": "US9818111026",
+  "inception": "1955-01-01",
+  "employees": null,
+  "industry": null,
+  "headquarters": "Columbus",
+  "executives": [],
+  "board": [],
+  "founders": [
+    {
+      "name": "John H. McConnell"
+    }
+  ],
+  "products": [],
+  "countries": []
+}

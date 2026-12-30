@@ -1,0 +1,32 @@
+{
+  "ticker": "SWX",
+  "qid": "Q7571280",
+  "fetchedAt": "2026-12-30T22:58:14.239124Z",
+  "source": "wikidata",
+  "matchedBy": "cik",
+  "officers": "current",
+  "cik": "0001692115",
+  "name": "Southwest Gas",
+  "description": "investor-owned utility based in Las Vegas, Nevada, United States",
+  "website": "https://www.swgas.com/",
+  "isin": "US8448951025",
+  "inception": "1931-01-01",
+  "employees": null,
+  "industry": null,
+  "headquarters": null,
+  "executives": [],
+  "board": [],
+  "founders": [],
+  "products": [],
+  "countries": [
+    {
+      "name": "Nevada"
+    },
+    {
+      "name": "California"
+    },
+    {
+      "name": "Arizona"
+    }
+  ]
+}

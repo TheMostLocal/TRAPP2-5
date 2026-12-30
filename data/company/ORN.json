@@ -1,0 +1,13 @@
+{
+  "ticker": "ORN",
+  "fetchedAt": "2026-12-30T22:54:20.415025Z",
+  "source": "wikidata",
+  "_noEntity": true,
+  "name": null,
+  "_rejected": {
+    "qid": "Q139354592",
+    "name": "Ornsirin Holding",
+    "how": "listing",
+    "why": "another name ('Ornsirin Holding' for 'Orion Group Holdings, Inc.')"
+  }
+}

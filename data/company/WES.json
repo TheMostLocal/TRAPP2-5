@@ -1,0 +1,13 @@
+{
+  "ticker": "WES",
+  "fetchedAt": "2026-12-30T23:01:17.796254Z",
+  "source": "wikidata",
+  "_noEntity": true,
+  "name": null,
+  "_rejected": {
+    "qid": "Q908144",
+    "name": "Wesfarmers",
+    "how": "ticker",
+    "why": "a company of australia; the listing's is united states"
+  }
+}

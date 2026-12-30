@@ -1,0 +1,27 @@
+{
+  "ticker": "SFL",
+  "qid": "Q141592559",
+  "fetchedAt": "2026-12-30T22:56:55.353104Z",
+  "source": "wikidata",
+  "matchedBy": "cik",
+  "officers": "current",
+  "cik": "0001289877",
+  "name": "SFL Corporation Ltd.",
+  "description": "Bermuda-incorporated maritime and offshore asset owner",
+  "website": "https://www.sflcorp.com/",
+  "isin": "BMG7738W1064",
+  "inception": "2003-10-10",
+  "employees": null,
+  "industry": null,
+  "headquarters": "Hamilton",
+  "executives": [
+    {
+      "name": "Ole B. Hjertaker",
+      "role": "Chief Executive Officer"
+    }
+  ],
+  "board": [],
+  "founders": [],
+  "products": [],
+  "countries": []
+}

@@ -1,0 +1,73 @@
+{
+  "ticker": "E",
+  "qid": "Q565594",
+  "fetchedAt": "2026-12-30T22:44:37.788337Z",
+  "source": "wikidata",
+  "matchedBy": "listing",
+  "officers": "current",
+  "cik": "0001002242",
+  "name": "Eni",
+  "description": "multinational oil and gas company based in Italy",
+  "website": "https://www.eni.com/",
+  "isin": "IT0003132476",
+  "inception": "1953-02-10",
+  "employees": 32349,
+  "industry": "energy industry",
+  "headquarters": "San Donato Milanese",
+  "executives": [],
+  "board": [],
+  "founders": [
+    {
+      "name": "Enrico Mattei"
+    }
+  ],
+  "products": [
+    {
+      "name": "natural gas"
+    },
+    {
+      "name": "petroleum"
+    },
+    {
+      "name": "engineering"
+    },
+    {
+      "name": "electric power"
+    }
+  ],
+  "countries": [
+    {
+      "name": "Europe"
+    },
+    {
+      "name": "worldwide"
+    },
+    {
+      "name": "metropolitan France"
+    },
+    {
+      "name": "Nigeria"
+    },
+    {
+      "name": "Cyprus"
+    },
+    {
+      "name": "Kazakhstan"
+    },
+    {
+      "name": "Austria"
+    },
+    {
+      "name": "Germany"
+    },
+    {
+      "name": "Italy"
+    },
+    {
+      "name": "Switzerland"
+    },
+    {
+      "name": "Spain"
+    }
+  ]
+}

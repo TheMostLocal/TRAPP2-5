@@ -1,0 +1,27 @@
+{
+  "ticker": "WAB",
+  "qid": "Q741707",
+  "fetchedAt": "2026-12-30T23:01:00.674674Z",
+  "source": "wikidata",
+  "matchedBy": "cik",
+  "officers": "current",
+  "cik": "0000943452",
+  "name": "Wabtec",
+  "description": "American transport rolling stock manufacturer",
+  "website": "https://www.wabteccorp.com/",
+  "isin": "US9297401088",
+  "inception": "1999-01-01",
+  "employees": null,
+  "industry": "transport industry",
+  "headquarters": "Wilmerding",
+  "executives": [
+    {
+      "name": "Rafael Santana",
+      "role": "Chief Executive Officer"
+    }
+  ],
+  "board": [],
+  "founders": [],
+  "products": [],
+  "countries": []
+}

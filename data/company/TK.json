@@ -1,0 +1,13 @@
+{
+  "ticker": "TK",
+  "fetchedAt": "2026-12-30T22:59:04.369517Z",
+  "source": "wikidata",
+  "_noEntity": true,
+  "name": null,
+  "_rejected": {
+    "qid": "Q13014692",
+    "name": "Thitikorn",
+    "how": "listing",
+    "why": "another name ('Thitikorn' for 'Teekay Corporation Ltd.')"
+  }
+}

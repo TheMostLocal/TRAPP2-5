@@ -1,0 +1,27 @@
+{
+  "ticker": "VIST",
+  "qid": "Q98525405",
+  "fetchedAt": "2026-12-30T23:00:35.578011Z",
+  "source": "wikidata",
+  "matchedBy": "listing",
+  "officers": "current",
+  "cik": "0001762506",
+  "name": "Vista Oil & Gas",
+  "description": "oil and gas company",
+  "website": "https://www.vistaenergy.com/",
+  "isin": "US92837L1098",
+  "inception": "2017-01-01",
+  "employees": null,
+  "industry": "petroleum industry",
+  "headquarters": null,
+  "executives": [
+    {
+      "name": "Miguel Galluccio",
+      "role": "Chief Executive Officer"
+    }
+  ],
+  "board": [],
+  "founders": [],
+  "products": [],
+  "countries": []
+}

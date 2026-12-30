@@ -1,0 +1,26 @@
+{
+  "ticker": "TTC",
+  "qid": "Q935059",
+  "fetchedAt": "2026-12-30T22:59:41.243138Z",
+  "source": "wikidata",
+  "matchedBy": "cik",
+  "officers": "current",
+  "cik": "0000737758",
+  "name": "Toro",
+  "description": "American gardening equipment company",
+  "website": "http://www.toro.fr",
+  "isin": "US8910921084",
+  "inception": "1914-01-01",
+  "employees": null,
+  "industry": "mechanical engineering",
+  "headquarters": "Bloomington",
+  "executives": [],
+  "board": [],
+  "founders": [],
+  "products": [
+    {
+      "name": "lawn mower"
+    }
+  ],
+  "countries": []
+}

@@ -1,0 +1,13 @@
+{
+  "ticker": "TEN",
+  "fetchedAt": "2026-12-30T22:58:39.939289Z",
+  "source": "wikidata",
+  "_noEntity": true,
+  "name": null,
+  "_rejected": {
+    "qid": "Q1509038",
+    "name": "Tenneco",
+    "how": "listing",
+    "why": "a company of united states; the listing's is greece"
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "ticker": "ORA",
+  "qid": "Q1549511",
+  "fetchedAt": "2026-12-30T22:54:17.391178Z",
+  "source": "wikidata",
+  "matchedBy": "listing",
+  "officers": "current",
+  "cik": "0001296445",
+  "name": "Ormat Technologies",
+  "description": "Israeli American public energy company",
+  "website": "http://www.ormat.com/",
+  "isin": "US6866881021",
+  "inception": "1994-01-01",
+  "employees": null,
+  "industry": null,
+  "headquarters": "Yavne",
+  "executives": [
+    {
+      "name": "Lucien Y. Bronicki",
+      "role": "Chief Executive Officer"
+    }
+  ],
+  "board": [],
+  "founders": [
+    {
+      "name": "Yehudit Bronicki"
+    }
+  ],
+  "products": [
+    {
+      "name": "geothermal power"
+    }
+  ],
+  "countries": [
+    {
+      "name": "Nevada"
+    },
+    {
+      "name": "California"
+    }
+  ]
+}

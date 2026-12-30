@@ -1,0 +1,30 @@
+{
+  "ticker": "SSL",
+  "qid": "Q905998",
+  "fetchedAt": "2026-12-30T22:57:52.389094Z",
+  "source": "wikidata",
+  "matchedBy": "listing",
+  "officers": "current",
+  "cik": "0000314590",
+  "name": "Sasol",
+  "description": "South African energy and chemical company",
+  "website": "https://www.sasol.com",
+  "isin": "ZAE000006896",
+  "inception": "1950-01-01",
+  "employees": null,
+  "industry": "petroleum industry",
+  "headquarters": "Johannesburg",
+  "executives": [],
+  "board": [],
+  "founders": [
+    {
+      "name": "Pierre Etienne Rousseau"
+    }
+  ],
+  "products": [],
+  "countries": [
+    {
+      "name": "South Africa"
+    }
+  ]
+}

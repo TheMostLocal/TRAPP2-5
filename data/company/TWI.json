@@ -1,0 +1,26 @@
+{
+  "ticker": "TWI",
+  "qid": "Q7809776",
+  "fetchedAt": "2026-12-30T22:59:48.901005Z",
+  "source": "wikidata",
+  "matchedBy": "listing",
+  "officers": "current",
+  "cik": "0000899751",
+  "name": "Titan Tire Corporation",
+  "description": "American tire corporation",
+  "website": "http://www.titan-intl.com/",
+  "isin": null,
+  "inception": "1990-01-01",
+  "employees": null,
+  "industry": null,
+  "headquarters": "Quincy",
+  "executives": [],
+  "board": [],
+  "founders": [
+    {
+      "name": "Morry Taylor"
+    }
+  ],
+  "products": [],
+  "countries": []
+}

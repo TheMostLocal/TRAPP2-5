@@ -1,0 +1,30 @@
+{
+  "ticker": "TGS",
+  "qid": "Q2449642",
+  "fetchedAt": "2026-12-30T22:58:54.815025Z",
+  "source": "wikidata",
+  "matchedBy": "listing",
+  "officers": "current",
+  "cik": "0000931427",
+  "name": "Transportadora de Gas del Sur",
+  "description": "Argentine energy company",
+  "website": "https://www.tgs.com.ar/",
+  "isin": "US8938702045",
+  "inception": "1992-12-05",
+  "employees": null,
+  "industry": null,
+  "headquarters": "Buenos Aires",
+  "executives": [],
+  "board": [],
+  "founders": [],
+  "products": [
+    {
+      "name": "natural gas"
+    }
+  ],
+  "countries": [
+    {
+      "name": "Argentina"
+    }
+  ]
+}
