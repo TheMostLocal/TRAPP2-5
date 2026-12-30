@@ -1,6 +1,6 @@
 {
   "ticker": "AIR",
-  "fetchedAt": "2026-12-28T20:13:42.042022Z",
+  "fetchedAt": "2026-12-30T22:39:27.541817Z",
   "people": [
     {
       "qid": "Q33158035",
@@ -77,9 +77,9 @@
         "birthPlace": "Madrid",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Amparo-moraleda-martinez.jpg",
         "occupations": [
-          "businessperson",
           "business executive",
-          "industrial engineer"
+          "industrial engineer",
+          "businessperson"
         ],
         "education": [
           "Comillas Pontifical University",
