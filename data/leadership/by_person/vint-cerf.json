@@ -6,9 +6,9 @@
   "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Dr%20Vint%20Cerf%20ForMemRS.jpg",
   "occupations": [
     "university teacher",
+    "engineer",
     "technology evangelist",
-    "computer scientist",
-    "engineer"
+    "computer scientist"
   ],
   "education": [
     "University of California, Los Angeles",
@@ -16,11 +16,6 @@
     "Stanford University"
   ],
   "employers": [
-    {
-      "company": "Google",
-      "start": null,
-      "end": null
-    },
     {
       "company": "Defense Advanced Research Projects Agency",
       "start": null,
@@ -33,6 +28,11 @@
     },
     {
       "company": "Stanford University",
+      "start": null,
+      "end": null
+    },
+    {
+      "company": "Google",
       "start": null,
       "end": null
     }
