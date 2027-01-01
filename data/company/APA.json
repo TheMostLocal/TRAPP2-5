@@ -1,0 +1,30 @@
+{
+  "ticker": "APA",
+  "qid": "Q119991",
+  "fetchedAt": "2027-01-01T15:17:16.399273Z",
+  "source": "wikidata",
+  "matchedBy": "listing",
+  "officers": "current",
+  "cik": "0001841666",
+  "name": "APA Corporation",
+  "description": "Holding company for Apache Corporation, an American company engaged in hydrocarbon exploration.",
+  "website": "http://www.apachecorp.com",
+  "isin": "US0374111054",
+  "inception": "1954-01-01",
+  "employees": null,
+  "industry": "gas industry",
+  "headquarters": "Houston",
+  "executives": [],
+  "board": [],
+  "founders": [
+    {
+      "name": "Raymond Plank"
+    }
+  ],
+  "products": [
+    {
+      "name": "petroleum"
+    }
+  ],
+  "countries": []
+}

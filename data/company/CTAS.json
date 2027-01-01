@@ -1,0 +1,29 @@
+{
+  "ticker": "CTAS",
+  "qid": "Q1092571",
+  "fetchedAt": "2027-01-01T15:16:54.558429Z",
+  "source": "wikidata",
+  "matchedBy": "cik",
+  "officers": "current",
+  "cik": "0000723254",
+  "name": "Cintas",
+  "description": "American business services providing uniforms, safety, hygiene and more",
+  "website": "http://www.cintas.com/",
+  "isin": "US1729081059",
+  "inception": "1968-01-01",
+  "employees": null,
+  "industry": "tertiary sector of the economy",
+  "headquarters": "Cincinnati",
+  "executives": [],
+  "board": [],
+  "founders": [],
+  "products": [],
+  "countries": [
+    {
+      "name": "United States"
+    },
+    {
+      "name": "Canada"
+    }
+  ]
+}

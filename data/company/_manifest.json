@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T23:02:12.565483Z",
+  "generatedAt": "2027-01-01T15:19:52.688503Z",
   "source": "wikidata",
   "tickers": {
     "ABM": {
@@ -2811,6 +2811,121 @@
       "ok": false,
       "msg": "no Wikidata QID found",
       "fetchedAt": "2026-12-30T23:02:10.677393Z"
+    },
+    "AAUC": {
+      "ok": false,
+      "msg": "no Wikidata QID found",
+      "fetchedAt": "2027-01-01T15:16:50.718593Z"
+    },
+    "CTAS": {
+      "ok": true,
+      "msg": "QID=Q1092571 by cik, 0 execs, 0 board, 0 products",
+      "fetchedAt": "2027-01-01T15:16:54.558734Z"
+    },
+    "RKLB": {
+      "ok": true,
+      "msg": "QID=Q140994560 by cik, 1 execs, 0 board, 0 products",
+      "fetchedAt": "2027-01-01T15:16:56.494263Z"
+    },
+    "AXON": {
+      "ok": true,
+      "msg": "QID=Q690604 by listing, 0 execs, 0 board, 2 products",
+      "fetchedAt": "2027-01-01T15:16:59.703596Z"
+    },
+    "REPYF": {
+      "ok": false,
+      "msg": "no Wikidata QID found",
+      "fetchedAt": "2027-01-01T15:17:03.618721Z"
+    },
+    "VRSK": {
+      "ok": true,
+      "msg": "QID=Q7921370 by cik, 0 execs, 0 board, 0 products",
+      "fetchedAt": "2027-01-01T15:17:07.960221Z"
+    },
+    "VNOM": {
+      "ok": false,
+      "msg": "no Wikidata QID found",
+      "fetchedAt": "2027-01-01T15:17:10.753812Z"
+    },
+    "NDSN": {
+      "ok": true,
+      "msg": "QID=Q1998662 by cik, 0 execs, 0 board, 0 products",
+      "fetchedAt": "2027-01-01T15:17:13.152746Z"
+    },
+    "APA": {
+      "ok": true,
+      "msg": "QID=Q119991 by listing, 0 execs, 0 board, 1 products",
+      "fetchedAt": "2027-01-01T15:17:16.399540Z"
+    },
+    "STRL": {
+      "ok": false,
+      "msg": "no Wikidata QID found",
+      "fetchedAt": "2027-01-01T15:17:18.908054Z"
+    },
+    "AVAV": {
+      "ok": true,
+      "msg": "QID=Q919300 by cik, 0 execs, 0 board, 0 products",
+      "fetchedAt": "2027-01-01T15:17:20.792202Z"
+    },
+    "BTG": {
+      "ok": true,
+      "msg": "QID=Q22671405 by listing, 0 execs, 0 board, 0 products",
+      "fetchedAt": "2027-01-01T15:17:22.801676Z"
+    },
+    "POWL": {
+      "ok": true,
+      "msg": "QID=Q7236078 by cik, 0 execs, 0 board, 0 products",
+      "fetchedAt": "2027-01-01T15:17:24.614517Z"
+    },
+    "BCPC": {
+      "ok": false,
+      "msg": "no Wikidata QID found",
+      "fetchedAt": "2027-01-01T15:17:27.461610Z"
+    },
+    "FRVO": {
+      "ok": false,
+      "msg": "no Wikidata QID found",
+      "fetchedAt": "2027-01-01T15:17:30.017282Z"
+    },
+    "SSRM": {
+      "ok": true,
+      "msg": "QID=Q7516369 by cik, 0 execs, 0 board, 1 products",
+      "fetchedAt": "2027-01-01T15:17:31.861630Z"
+    },
+    "FLY": {
+      "ok": false,
+      "msg": "QID Q5426582 (FLY Leasing, by listing) is not this company - another name ('FLY Leasing' for 'Firefly Aerospace Inc.')",
+      "fetchedAt": "2027-01-01T15:17:34.450081Z"
+    },
+    "ARLP": {
+      "ok": false,
+      "msg": "no Wikidata QID found",
+      "fetchedAt": "2027-01-01T15:17:37.190205Z"
+    },
+    "CENX": {
+      "ok": true,
+      "msg": "QID=Q18619982 by listing, 0 execs, 0 board, 1 products",
+      "fetchedAt": "2027-01-01T15:17:39.054513Z"
+    },
+    "USAR": {
+      "ok": true,
+      "msg": "QID=Q136659556 by listing, 0 execs, 0 board, 0 products",
+      "fetchedAt": "2027-01-01T15:17:40.955231Z"
+    },
+    "CRML": {
+      "ok": false,
+      "msg": "no Wikidata QID found",
+      "fetchedAt": "2027-01-01T15:17:44.144861Z"
+    },
+    "ASM": {
+      "ok": false,
+      "msg": "QID Q2478569 (ASM International, by listing) is not this company - a company of netherlands; the listing's is canada",
+      "fetchedAt": "2027-01-01T15:17:49.092957Z"
+    },
+    "XRX": {
+      "ok": true,
+      "msg": "QID=Q152433 by cik, 0 execs, 0 board, 8 products",
+      "fetchedAt": "2027-01-01T15:19:50.949224Z"
     }
   }
 }

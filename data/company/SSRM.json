@@ -1,0 +1,26 @@
+{
+  "ticker": "SSRM",
+  "qid": "Q7516369",
+  "fetchedAt": "2027-01-01T15:17:31.861409Z",
+  "source": "wikidata",
+  "matchedBy": "cik",
+  "officers": "current",
+  "cik": "0000921638",
+  "name": "SSR Mining",
+  "description": "Australian public company",
+  "website": "http://www.silverstandard.com",
+  "isin": "CA7847301032",
+  "inception": "1946-01-01",
+  "employees": null,
+  "industry": "zinc industry",
+  "headquarters": "Vancouver",
+  "executives": [],
+  "board": [],
+  "founders": [],
+  "products": [
+    {
+      "name": "silver"
+    }
+  ],
+  "countries": []
+}

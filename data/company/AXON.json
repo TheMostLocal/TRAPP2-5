@@ -1,0 +1,29 @@
+{
+  "ticker": "AXON",
+  "qid": "Q690604",
+  "fetchedAt": "2027-01-01T15:16:59.703355Z",
+  "source": "wikidata",
+  "matchedBy": "listing",
+  "officers": "current",
+  "cik": "0001069183",
+  "name": "Axon Enterprise",
+  "description": "US American weapons manufacturer",
+  "website": "https://www.axon.com/",
+  "isin": "US87651B1044",
+  "inception": "1993-09-01",
+  "employees": null,
+  "industry": "arms industry",
+  "headquarters": "Scottsdale",
+  "executives": [],
+  "board": [],
+  "founders": [],
+  "products": [
+    {
+      "name": "body camera"
+    },
+    {
+      "name": "Taser"
+    }
+  ],
+  "countries": []
+}

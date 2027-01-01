@@ -1,0 +1,13 @@
+{
+  "ticker": "ASM",
+  "fetchedAt": "2027-01-01T15:17:49.092775Z",
+  "source": "wikidata",
+  "_noEntity": true,
+  "name": null,
+  "_rejected": {
+    "qid": "Q2478569",
+    "name": "ASM International",
+    "how": "listing",
+    "why": "a company of netherlands; the listing's is canada"
+  }
+}

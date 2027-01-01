@@ -1,0 +1,26 @@
+{
+  "ticker": "AVAV",
+  "qid": "Q919300",
+  "fetchedAt": "2027-01-01T15:17:20.791973Z",
+  "source": "wikidata",
+  "matchedBy": "cik",
+  "officers": "current",
+  "cik": "0001368622",
+  "name": "AeroVironment",
+  "description": "Company that designs and manufactures UAVs for U.S. Department of Defense and allied military services",
+  "website": "http://www.avinc.com",
+  "isin": "US0080731088",
+  "inception": "1971-01-01",
+  "employees": null,
+  "industry": "aerospace industry",
+  "headquarters": "Simi Valley",
+  "executives": [],
+  "board": [],
+  "founders": [
+    {
+      "name": "Paul MacCready"
+    }
+  ],
+  "products": [],
+  "countries": []
+}

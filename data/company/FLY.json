@@ -1,0 +1,13 @@
+{
+  "ticker": "FLY",
+  "fetchedAt": "2027-01-01T15:17:34.449882Z",
+  "source": "wikidata",
+  "_noEntity": true,
+  "name": null,
+  "_rejected": {
+    "qid": "Q5426582",
+    "name": "FLY Leasing",
+    "how": "listing",
+    "why": "another name ('FLY Leasing' for 'Firefly Aerospace Inc.')"
+  }
+}

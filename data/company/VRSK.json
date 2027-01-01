@@ -1,0 +1,22 @@
+{
+  "ticker": "VRSK",
+  "qid": "Q7921370",
+  "fetchedAt": "2027-01-01T15:17:07.959968Z",
+  "source": "wikidata",
+  "matchedBy": "cik",
+  "officers": "current",
+  "cik": "0001442145",
+  "name": "Verisk Analytics",
+  "description": "American data analytics and risk assessment firm",
+  "website": "http://www.verisk.com/",
+  "isin": "US92345Y1064",
+  "inception": "1971-01-01",
+  "employees": null,
+  "industry": "data analysis",
+  "headquarters": "Jersey City",
+  "executives": [],
+  "board": [],
+  "founders": [],
+  "products": [],
+  "countries": []
+}

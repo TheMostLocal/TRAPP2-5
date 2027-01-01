@@ -1,0 +1,22 @@
+{
+  "ticker": "BTG",
+  "qid": "Q22671405",
+  "fetchedAt": "2027-01-01T15:17:22.801467Z",
+  "source": "wikidata",
+  "matchedBy": "listing",
+  "officers": "current",
+  "cik": "0001429937",
+  "name": "B2Gold",
+  "description": "Canadian gold-mining company",
+  "website": "http://www.b2gold.com",
+  "isin": "CA11777Q2099",
+  "inception": "2007-01-01",
+  "employees": null,
+  "industry": "mining",
+  "headquarters": "Vancouver",
+  "executives": [],
+  "board": [],
+  "founders": [],
+  "products": [],
+  "countries": []
+}

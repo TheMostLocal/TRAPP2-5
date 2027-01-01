@@ -1,0 +1,27 @@
+{
+  "ticker": "RKLB",
+  "qid": "Q140994560",
+  "fetchedAt": "2027-01-01T15:16:56.494041Z",
+  "source": "wikidata",
+  "matchedBy": "cik",
+  "officers": "current",
+  "cik": "0001819994",
+  "name": "Rocket Lab Corporation",
+  "description": "holding company of Rocket Lab",
+  "website": null,
+  "isin": "US7731211089",
+  "inception": "2025-05-23",
+  "employees": null,
+  "industry": null,
+  "headquarters": "Long Beach",
+  "executives": [
+    {
+      "name": "Peter Beck",
+      "role": "Chief Executive Officer"
+    }
+  ],
+  "board": [],
+  "founders": [],
+  "products": [],
+  "countries": []
+}

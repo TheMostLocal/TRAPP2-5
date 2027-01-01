@@ -1,0 +1,22 @@
+{
+  "ticker": "NDSN",
+  "qid": "Q1998662",
+  "fetchedAt": "2027-01-01T15:17:13.152496Z",
+  "source": "wikidata",
+  "matchedBy": "cik",
+  "officers": "current",
+  "cik": "0000072331",
+  "name": "Nordson Corporation",
+  "description": "American multinational corporation",
+  "website": "http://www.nordson.com/de-de/pages/home.aspx",
+  "isin": "US6556631025",
+  "inception": "1954-01-01",
+  "employees": null,
+  "industry": null,
+  "headquarters": "Westlake",
+  "executives": [],
+  "board": [],
+  "founders": [],
+  "products": [],
+  "countries": []
+}

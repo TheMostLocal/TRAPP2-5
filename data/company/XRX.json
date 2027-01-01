@@ -1,0 +1,51 @@
+{
+  "ticker": "XRX",
+  "qid": "Q152433",
+  "fetchedAt": "2027-01-01T15:19:50.948969Z",
+  "source": "wikidata",
+  "matchedBy": "cik",
+  "officers": "current",
+  "cik": "0001770450",
+  "name": "Xerox",
+  "description": "American document management corporation",
+  "website": "https://www.xerox.com/",
+  "isin": "US9841211033",
+  "inception": "1906-04-18",
+  "employees": 136500,
+  "industry": "computer industry",
+  "headquarters": "Norwalk",
+  "executives": [],
+  "board": [],
+  "founders": [
+    {
+      "name": "Joseph C. Wilson"
+    }
+  ],
+  "products": [
+    {
+      "name": "office supply"
+    },
+    {
+      "name": "wide-format printer"
+    },
+    {
+      "name": "projector"
+    },
+    {
+      "name": "multifunction printer"
+    },
+    {
+      "name": "image scanner"
+    },
+    {
+      "name": "printer"
+    },
+    {
+      "name": "photocopier"
+    },
+    {
+      "name": "software"
+    }
+  ],
+  "countries": []
+}

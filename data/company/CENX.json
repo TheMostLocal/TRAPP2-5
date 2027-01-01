@@ -1,0 +1,26 @@
+{
+  "ticker": "CENX",
+  "qid": "Q18619982",
+  "fetchedAt": "2027-01-01T15:17:39.054258Z",
+  "source": "wikidata",
+  "matchedBy": "listing",
+  "officers": "current",
+  "cik": "0000949157",
+  "name": "Century Aluminum",
+  "description": "American aluminum manufacturer",
+  "website": "http://www.centuryaluminum.com/",
+  "isin": "US1564311082",
+  "inception": "1995-01-01",
+  "employees": 1300,
+  "industry": null,
+  "headquarters": "Chicago",
+  "executives": [],
+  "board": [],
+  "founders": [],
+  "products": [
+    {
+      "name": "aluminium"
+    }
+  ],
+  "countries": []
+}
