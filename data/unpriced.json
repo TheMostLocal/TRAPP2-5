@@ -1,17 +1,17 @@
 {
- "asOf": "2027-01-01T01:23:25+00:00",
+ "asOf": "2027-01-02T07:53:45+00:00",
  "of": 668,
  "count": 2,
  "tickers": {
   "DX=F": {
    "since": "2026-12-30",
-   "runs": 3,
+   "runs": 4,
    "listed": "DX=F",
    "onExchangeList": false
   },
   "^MERV": {
    "since": "2026-12-30",
-   "runs": 3,
+   "runs": 4,
    "listed": "^MERV",
    "onExchangeList": false
   }
